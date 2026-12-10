@@ -1,0 +1,247 @@
+{
+ "actions": [],
+ "creation": "2026-12-09 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "account_section",
+  "api_key",
+  "list_id",
+  "account_column",
+  "test_connection",
+  "contacts_section",
+  "sync_contacts",
+  "contact_scope",
+  "contacts_column",
+  "contacts_synced_at",
+  "orders_section",
+  "sync_orders",
+  "send_all_orders",
+  "orders_column",
+  "orders_synced_at",
+  "sync_section",
+  "sync_now",
+  "sync_column",
+  "last_sync_message",
+  "webhook_section",
+  "webhook_enabled",
+  "webhook_secret",
+  "global_unsubscribe",
+  "webhook_column",
+  "webhook_url_html",
+  "website_section",
+  "tracking_enabled",
+  "remarketing_id",
+  "mail_section",
+  "send_mail",
+  "smtp_account_id"
+ ],
+ "fields": [
+  {
+   "fieldname": "account_section",
+   "fieldtype": "Section Break",
+   "label": "NewsMAN account"
+  },
+  {
+   "description": "The API token of the NewsMAN account, from Account > API: &lt;user id&gt;-&lt;api key&gt;.",
+   "fieldname": "api_key",
+   "fieldtype": "Password",
+   "label": "API key"
+  },
+  {
+   "description": "Save the API key first: the lists of the account are then read from NewsMAN.",
+   "fieldname": "list_id",
+   "fieldtype": "Select",
+   "label": "List"
+  },
+  {
+   "fieldname": "account_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "test_connection",
+   "fieldtype": "Button",
+   "label": "Test connection"
+  },
+  {
+   "fieldname": "contacts_section",
+   "fieldtype": "Section Break",
+   "label": "Contacts"
+  },
+  {
+   "default": "0",
+   "description": "Every hour, the contacts that changed and have an email address are sent to the list. Unsubscribed contacts are never sent.",
+   "fieldname": "sync_contacts",
+   "fieldtype": "Check",
+   "label": "Send contacts to the list"
+  },
+  {
+   "default": "All contacts",
+   "depends_on": "sync_contacts",
+   "fieldname": "contact_scope",
+   "fieldtype": "Select",
+   "label": "Which contacts",
+   "options": "All contacts\nContacts of customers and leads"
+  },
+  {
+   "fieldname": "contacts_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "contacts_synced_at",
+   "fieldtype": "Datetime",
+   "label": "Contacts sent up to",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "orders_section",
+   "fieldtype": "Section Break",
+   "label": "Sales orders (ERPNext)"
+  },
+  {
+   "default": "0",
+   "description": "Every hour, the submitted sales orders that changed since the last run are sent, and so is the new status of the orders sent before (a cancelled order, for example).",
+   "fieldname": "sync_orders",
+   "fieldtype": "Check",
+   "label": "Send submitted sales orders to NewsMAN remarketing"
+  },
+  {
+   "depends_on": "sync_orders",
+   "description": "For the first load: sends every submitted sales order, in the background.",
+   "fieldname": "send_all_orders",
+   "fieldtype": "Button",
+   "label": "Send all orders now"
+  },
+  {
+   "fieldname": "orders_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "orders_synced_at",
+   "fieldtype": "Datetime",
+   "label": "Orders sent up to",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "sync_section",
+   "fieldtype": "Section Break",
+   "label": "Sync"
+  },
+  {
+   "description": "Runs now, in the background, what the scheduler runs every hour.",
+   "fieldname": "sync_now",
+   "fieldtype": "Button",
+   "label": "Sync now"
+  },
+  {
+   "fieldname": "sync_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_sync_message",
+   "fieldtype": "Small Text",
+   "label": "Last sync",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "webhook_section",
+   "fieldtype": "Section Break",
+   "label": "Webhook"
+  },
+  {
+   "default": "0",
+   "description": "An unsubscribe, a spam complaint or a hard bounce reported by NewsMAN marks the contacts with that address as unsubscribed.",
+   "fieldname": "webhook_enabled",
+   "fieldtype": "Check",
+   "label": "Accept the webhook calls of NewsMAN"
+  },
+  {
+   "depends_on": "webhook_enabled",
+   "description": "Left empty, a secret is made when the settings are saved.",
+   "fieldname": "webhook_secret",
+   "fieldtype": "Password",
+   "label": "Webhook secret"
+  },
+  {
+   "default": "0",
+   "depends_on": "webhook_enabled",
+   "description": "Off: the address is only marked as unsubscribed from marketing (contacts, leads, email groups). On: a global Email Unsubscribe record is added too, and this site then sends no email at all to the address, order and invoice emails included.",
+   "fieldname": "global_unsubscribe",
+   "fieldtype": "Check",
+   "label": "Also stop all email of this site to the address"
+  },
+  {
+   "fieldname": "webhook_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "webhook_url_html",
+   "fieldtype": "HTML",
+   "label": "Webhook URL"
+  },
+  {
+   "fieldname": "website_section",
+   "fieldtype": "Section Break",
+   "label": "Website"
+  },
+  {
+   "default": "0",
+   "fieldname": "tracking_enabled",
+   "fieldtype": "Check",
+   "label": "Add the NewsMAN tracking script to the website pages"
+  },
+  {
+   "depends_on": "tracking_enabled",
+   "description": "From NewsMAN, Settings > Remarketing: four parts joined by dashes.",
+   "fieldname": "remarketing_id",
+   "fieldtype": "Data",
+   "label": "Remarketing ID",
+   "mandatory_depends_on": "tracking_enabled"
+  },
+  {
+   "fieldname": "mail_section",
+   "fieldtype": "Section Break",
+   "label": "Email"
+  },
+  {
+   "default": "0",
+   "description": "The Email Queue hands every message to the NewsMAN transactional API in place of the SMTP server of the Email Account. The sender must be on a domain the NewsMAN account may send from.",
+   "fieldname": "send_mail",
+   "fieldtype": "Check",
+   "label": "Send the email of this site through NewsMAN"
+  },
+  {
+   "depends_on": "send_mail",
+   "description": "Optional: the ID shown with the SMTP settings in NewsMAN, when the list has several SMTP accounts.",
+   "fieldname": "smtp_account_id",
+   "fieldtype": "Data",
+   "label": "SMTP account ID"
+  }
+ ],
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-12-09 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "NewsMAN Connector",
+ "name": "NewsMAN Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

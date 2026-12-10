@@ -1,0 +1,44 @@
+[project]
+name = "newsman_connector"
+authors = [
+    { name = "NewsMAN", email = "info@newsman.com" }
+]
+description = "NewsMAN for Frappe and ERPNext: contacts and sales orders to NewsMAN, unsubscribes back, the tracking script, and email through NewsMAN."
+requires-python = ">=3.14"
+readme = "README.md"
+dynamic = ["version"]
+dependencies = [
+    # frappe is installed and managed by bench.
+    "newsman-sdk>=1.0.0.dev0,<2",
+]
+
+[project.urls]
+Homepage = "https://www.newsman.com"
+Repository = "https://github.com/Newsman/newsman-bridge-frappe"
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.bench.frappe-dependencies]
+frappe = ">=16.0.0,<17.0.0"
+
+[tool.ruff]
+line-length = 100
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "N", "UP", "B", "A", "C4", "SIM", "PT", "RET", "PIE", "PERF", "RUF", "S", "T20", "BLE", "FA"]
+ignore = ["S101", "SIM108", "RET505", "PERF203"]
+
+[tool.ruff.lint.per-file-ignores]
+# Frappe keeps the tests of a DocType beside it, and its test classes are unittest ones.
+"**/test_*.py" = ["S", "T20", "N802", "N817", "B018", "PT009", "PT011", "PT027", "BLE001"]
+"tools/**" = ["T20"]
+
+[tool.ruff.lint.flake8-builtins]
+ignorelist = ["list", "type", "filter", "all", "id", "format", "help", "input"]
+
+[tool.ruff.lint.isort]
+known-third-party = ["newsman", "frappe", "erpnext"]
+known-first-party = ["newsman_connector"]

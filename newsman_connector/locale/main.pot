@@ -1,0 +1,372 @@
+# Translations template for NewsMAN Connector.
+# Copyright (C) 2026 NewsMAN
+# This file is distributed under the same license as the NewsMAN Connector project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: NewsMAN Connector\n"
+"Report-Msgid-Bugs-To: info@newsman.com\n"
+"POT-Creation-Date: 2026-12-09 08:43+0000\n"
+"PO-Revision-Date: 2026-12-09 08:43+0000\n"
+"Last-Translator: info@newsman.com\n"
+"Language-Team: info@newsman.com\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: newsman_connector/client.py:50
+msgid "A test must give the NewsMAN client a transport."
+msgstr ""
+
+#. Label of the api_key (Password) field in DocType 'NewsMAN Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:49
+msgid "API key"
+msgstr ""
+
+#. Label of the webhook_enabled (Check) field in DocType 'NewsMAN Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:159
+msgid "Accept the webhook calls of NewsMAN"
+msgstr ""
+
+#. Label of the tracking_enabled (Check) field in DocType 'NewsMAN Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:194
+msgid "Add the NewsMAN tracking script to the website pages"
+msgstr ""
+
+#. Option for the 'Which contacts' (Select) field in DocType 'NewsMAN
+#. Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:84
+msgid "All contacts"
+msgstr ""
+
+#. Label of the global_unsubscribe (Check) field in DocType 'NewsMAN Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:174
+msgid "Also stop all email of this site to the address"
+msgstr ""
+
+#. Description of the 'Accept the webhook calls of NewsMAN' (Check) field in
+#. DocType 'NewsMAN Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:156
+msgid ""
+"An unsubscribe, a spam complaint or a hard bounce reported by NewsMAN marks "
+"the contacts with that address as unsubscribed."
+msgstr ""
+
+#: newsman_connector/client.py:64
+msgid "Choose the list in NewsMAN Settings first."
+msgstr ""
+
+#. Label of the contacts_section (Section Break) field in DocType 'NewsMAN
+#. Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:69
+msgid "Contacts"
+msgstr ""
+
+#. Option for the 'Which contacts' (Select) field in DocType 'NewsMAN
+#. Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:84
+msgid "Contacts of customers and leads"
+msgstr ""
+
+#. Label of the contacts_synced_at (Datetime) field in DocType 'NewsMAN
+#. Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:93
+msgid "Contacts sent up to"
+msgstr ""
+
+#. Label of the mail_section (Section Break) field in DocType 'NewsMAN
+#. Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:207
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.py:38
+msgid "Email"
+msgstr ""
+
+#: newsman_connector/client.py:44
+msgid "Enter the API key in NewsMAN Settings first."
+msgstr ""
+
+#. Description of the 'Send contacts to the list' (Check) field in DocType
+#. 'NewsMAN Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:73
+msgid ""
+"Every hour, the contacts that changed and have an email address are sent to "
+"the list. Unsubscribed contacts are never sent."
+msgstr ""
+
+#. Description of the 'Send submitted sales orders to NewsMAN remarketing'
+#. (Check) field in DocType 'NewsMAN Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:104
+msgid ""
+"Every hour, the submitted sales orders that changed since the last run are "
+"sent, and so is the new status of the orders sent before (a cancelled order,"
+" for example)."
+msgstr ""
+
+#. Description of the 'Send all orders now' (Button) field in DocType 'NewsMAN
+#. Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:111
+msgid ""
+"For the first load: sends every submitted sales order, in the background."
+msgstr ""
+
+#. Description of the 'Remarketing ID' (Data) field in DocType 'NewsMAN
+#. Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:198
+msgid "From NewsMAN, Settings > Remarketing: four parts joined by dashes."
+msgstr ""
+
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.js:13
+msgid ""
+"Give this address to NewsMAN as the webhook of the list. Keep it secret."
+msgstr ""
+
+#. Label of the last_sync_message (Small Text) field in DocType 'NewsMAN
+#. Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:145
+msgid "Last sync"
+msgstr ""
+
+#. Description of the 'Webhook secret' (Password) field in DocType 'NewsMAN
+#. Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:163
+msgid "Left empty, a secret is made when the settings are saved."
+msgstr ""
+
+#. Label of the list_id (Select) field in DocType 'NewsMAN Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:55
+msgid "List"
+msgstr ""
+
+#: newsman_connector/client.py:44 newsman_connector/client.py:64
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.js:39
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.py:100
+msgid "NewsMAN"
+msgstr ""
+
+#. Name of a DocType
+#: newsman_connector/newsman_connector/doctype/newsman_sent_order/newsman_sent_order.json:35
+msgid "NewsMAN Sent Order"
+msgstr ""
+
+#. Name of a DocType
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:229
+msgid "NewsMAN Settings"
+msgstr ""
+
+#. Label of the account_section (Section Break) field in DocType 'NewsMAN
+#. Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:43
+msgid "NewsMAN account"
+msgstr ""
+
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.js:28
+#, python-brace-format
+msgid "NewsMAN answered: the account has {0} list(s)."
+msgstr ""
+
+#: newsman_connector/mail.py:100
+#, python-brace-format
+msgid "NewsMAN did not accept the email for {0}: {1}"
+msgstr ""
+
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.py:100
+#, python-brace-format
+msgid "NewsMAN: {0}"
+msgstr ""
+
+#. Description of the 'Also stop all email of this site to the address'
+#. (Check)
+#. field in DocType 'NewsMAN Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:171
+msgid ""
+"Off: the address is only marked as unsubscribed from marketing (contacts, "
+"leads, email groups). On: a global Email Unsubscribe record is added too, "
+"and this site then sends no email at all to the address, order and invoice "
+"emails included."
+msgstr ""
+
+#. Description of the 'SMTP account ID' (Data) field in DocType 'NewsMAN
+#. Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:218
+msgid ""
+"Optional: the ID shown with the SMTP settings in NewsMAN, when the list has "
+"several SMTP accounts."
+msgstr ""
+
+#. Label of the orders_synced_at (Datetime) field in DocType 'NewsMAN
+#. Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:123
+msgid "Orders sent up to"
+msgstr ""
+
+#. Label of the remarketing_id (Data) field in DocType 'NewsMAN Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:201
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.py:25
+msgid "Remarketing ID"
+msgstr ""
+
+#. Description of the 'Sync now' (Button) field in DocType 'NewsMAN Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:133
+msgid "Runs now, in the background, what the scheduler runs every hour."
+msgstr ""
+
+#. Label of the smtp_account_id (Data) field in DocType 'NewsMAN Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:221
+msgid "SMTP account ID"
+msgstr ""
+
+#. Label of the sales_order (Data) field in DocType 'NewsMAN Sent Order'
+#: newsman_connector/newsman_connector/doctype/newsman_sent_order/newsman_sent_order.json:17
+msgid "Sales Order"
+msgstr ""
+
+#. Label of the orders_section (Section Break) field in DocType 'NewsMAN
+#. Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:100
+msgid "Sales orders (ERPNext)"
+msgstr ""
+
+#. Description of the 'List' (Select) field in DocType 'NewsMAN Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:52
+msgid ""
+"Save the API key first: the lists of the account are then read from NewsMAN."
+msgstr ""
+
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.js:75
+msgid "Save the settings first."
+msgstr ""
+
+#. Label of the send_all_orders (Button) field in DocType 'NewsMAN Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:114
+msgid "Send all orders now"
+msgstr ""
+
+#. Label of the sync_contacts (Check) field in DocType 'NewsMAN Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:76
+msgid "Send contacts to the list"
+msgstr ""
+
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.js:60
+msgid "Send every submitted sales order to NewsMAN?"
+msgstr ""
+
+#. Label of the sync_orders (Check) field in DocType 'NewsMAN Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:107
+msgid "Send submitted sales orders to NewsMAN remarketing"
+msgstr ""
+
+#. Label of the send_mail (Check) field in DocType 'NewsMAN Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:214
+msgid "Send the email of this site through NewsMAN"
+msgstr ""
+
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.py:37
+msgid "Sending email through NewsMAN needs the API key and the list."
+msgstr ""
+
+#. Label of the status (Data) field in DocType 'NewsMAN Sent Order'
+#: newsman_connector/newsman_connector/doctype/newsman_sent_order/newsman_sent_order.json:26
+msgid "Status sent to NewsMAN"
+msgstr ""
+
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.js:16
+msgid "Switch the webhook on and save: its address is shown here."
+msgstr ""
+
+#. Label of the sync_section (Section Break) field in DocType 'NewsMAN
+#. Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:130
+msgid "Sync"
+msgstr ""
+
+#. Label of the sync_now (Button) field in DocType 'NewsMAN Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:136
+msgid "Sync now"
+msgstr ""
+
+#. Name of a role
+#: newsman_connector/newsman_connector/doctype/newsman_sent_order/newsman_sent_order.json:43
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:238
+msgid "System Manager"
+msgstr ""
+
+#. Label of the test_connection (Button) field in DocType 'NewsMAN Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:64
+msgid "Test connection"
+msgstr ""
+
+#. Description of the 'API key' (Password) field in DocType 'NewsMAN Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:46
+msgid ""
+"The API token of the NewsMAN account, from Account > API: &lt;user "
+"id&gt;-&lt;api key&gt;."
+msgstr ""
+
+#. Description of the 'Send the email of this site through NewsMAN' (Check)
+#. field in DocType 'NewsMAN Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:211
+msgid ""
+"The Email Queue hands every message to the NewsMAN transactional API in "
+"place of the SMTP server of the Email Account. The sender must be on a "
+"domain the NewsMAN account may send from."
+msgstr ""
+
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.js:36
+msgid "The chosen list is not one of them."
+msgstr ""
+
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.js:34
+#, python-brace-format
+msgid "The chosen list is {0}."
+msgstr ""
+
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.js:63
+msgid "The orders were queued. Reload the page to see the result."
+msgstr ""
+
+#. Description of a DocType
+#: newsman_connector/newsman_connector/doctype/newsman_sent_order/newsman_sent_order.json:5
+msgid ""
+"The sales orders sent to NewsMAN remarketing, with the status NewsMAN has "
+"for each. Kept by the connector: a later change of the status of an order is"
+" sent once."
+msgstr ""
+
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.js:51
+msgid "The sync was queued. Reload the page to see its result."
+msgstr ""
+
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.py:20
+msgid "The tracking script needs the remarketing ID."
+msgstr ""
+
+#. Label of the webhook_section (Section Break) field in DocType 'NewsMAN
+#. Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:152
+msgid "Webhook"
+msgstr ""
+
+#. Label of the webhook_url_html (HTML) field in DocType 'NewsMAN Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.js:11
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:183
+msgid "Webhook URL"
+msgstr ""
+
+#. Label of the webhook_secret (Password) field in DocType 'NewsMAN Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:166
+msgid "Webhook secret"
+msgstr ""
+
+#. Label of the website_section (Section Break) field in DocType 'NewsMAN
+#. Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:188
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.py:20
+msgid "Website"
+msgstr ""
+
+#. Label of the contact_scope (Select) field in DocType 'NewsMAN Settings'
+#: newsman_connector/newsman_connector/doctype/newsman_settings/newsman_settings.json:83
+msgid "Which contacts"
+msgstr ""
