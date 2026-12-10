@@ -27,13 +27,6 @@ bench get-app https://github.com/Newsman/newsman-bridge-frappe
 bench --site <site> install-app newsman_connector
 ```
 
-`newsman-sdk` is not on PyPI yet: install it from GitHub into the environment of the bench
-before `bench get-app`:
-
-```bash
-./env/bin/pip install "git+https://github.com/Newsman/newsman-sdk-python"
-```
-
 The sync runs from the Frappe scheduler, in the `long` queue. The scheduler has to be enabled
 and the workers have to run, as on any production bench:
 

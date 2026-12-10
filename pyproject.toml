@@ -9,7 +9,7 @@ readme = "README.md"
 dynamic = ["version"]
 dependencies = [
     # frappe is installed and managed by bench.
-    "newsman-sdk>=1.0.0.dev0,<2",
+    "newsman-sdk>=1.0.0,<2",
 ]
 
 [project.urls]
